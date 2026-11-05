@@ -7,19 +7,19 @@ class MoshRs < Formula
     # There is no Intel macOS build.
     depends_on arch: :arm64
     on_arm do
-      url "https://github.com/Arunjay4213/mosh-rs/releases/download/v0.1.3/mosh-rs-v0.1.3-aarch64-apple-darwin.tar.gz"
-      sha256 "5e00f02021a80f4b64889826153424474d0791121f839d04baf7cdf8fdc82ad4"
+      url "https://github.com/Arunjay4213/mosh-rs/releases/download/v0.1.4/mosh-rs-v0.1.4-aarch64-apple-darwin.tar.gz"
+      sha256 "a528f6bc4941b0fed6a402850fc0a78ff0ae87296b6c6c1132108dffd702d96c"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/Arunjay4213/mosh-rs/releases/download/v0.1.3/mosh-rs-v0.1.3-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "06d913a0c10405aa48c11f48bcbe57e539ade907b679372f4cc725e5c51efe72"
+      url "https://github.com/Arunjay4213/mosh-rs/releases/download/v0.1.4/mosh-rs-v0.1.4-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "9ae6012583af544c32f3964158196c4987dc09b734e2d61d49366f488fe5ca1a"
     end
     on_intel do
-      url "https://github.com/Arunjay4213/mosh-rs/releases/download/v0.1.3/mosh-rs-v0.1.3-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "58253ac8e0601ff1979c8b03e7dce05cf28cce4d4840dd562132406e5c5b8f94"
+      url "https://github.com/Arunjay4213/mosh-rs/releases/download/v0.1.4/mosh-rs-v0.1.4-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "00f2299804bd855a88e7fccee6a1bac738601f6a13c210d83d19bc2e82bd3b9d"
     end
   end
 
@@ -30,7 +30,7 @@ class MoshRs < Formula
   end
 
   test do
-    assert_match "mosh-rs 0.1.3", shell_output("#{bin}/mosh --version")
-    assert_match "mosh-rs 0.1.3", shell_output("#{bin}/mosh-client --version")
+    assert_match "mosh-rs 0.1.4", shell_output("#{bin}/mosh --version")
+    assert_match "mosh-rs 0.1.4", shell_output("#{bin}/mosh-client --version")
   end
 end
