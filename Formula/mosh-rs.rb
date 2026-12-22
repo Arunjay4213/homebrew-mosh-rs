@@ -5,23 +5,23 @@ class MoshRs < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/Arunjay4213/mosh-rs/releases/download/v0.1.5/mosh-rs-v0.1.5-aarch64-apple-darwin.tar.gz"
-      sha256 "d904a9877459b93bc1c8439791f2aa9127dce3e66347ba3396f31838f27153e6"
+      url "https://github.com/Arunjay4213/mosh-rs/releases/download/v0.1.6/mosh-rs-v0.1.6-aarch64-apple-darwin.tar.gz"
+      sha256 "e2b73da0a1cc33143b86f2a49f6f3202d084b4bc115b529d1fa464994f5071a8"
     end
     on_intel do
-      url "https://github.com/Arunjay4213/mosh-rs/releases/download/v0.1.5/mosh-rs-v0.1.5-x86_64-apple-darwin.tar.gz"
-      sha256 "4ba33e047f26f1a5f98a99fd7f5d14ba34873948c647514e05c6e29b22e41ef7"
+      url "https://github.com/Arunjay4213/mosh-rs/releases/download/v0.1.6/mosh-rs-v0.1.6-x86_64-apple-darwin.tar.gz"
+      sha256 "964b48d01fb484d177c89ddf1f913c3db4861d2eba6e188d1a8ee06d351f2e73"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/Arunjay4213/mosh-rs/releases/download/v0.1.5/mosh-rs-v0.1.5-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "cba6f41eaefe2c3c6551b51ac3f776a823339441b56e9c6e0294767dd6a48f98"
+      url "https://github.com/Arunjay4213/mosh-rs/releases/download/v0.1.6/mosh-rs-v0.1.6-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "a92d5e72f3597f629780d8c9b3e863d32a46ddfde74a6be9998e9e76494c24ac"
     end
     on_intel do
-      url "https://github.com/Arunjay4213/mosh-rs/releases/download/v0.1.5/mosh-rs-v0.1.5-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "f1cb40352e840d14fb15756a16e5f2257031126120e2a04e81707b964c0e68a7"
+      url "https://github.com/Arunjay4213/mosh-rs/releases/download/v0.1.6/mosh-rs-v0.1.6-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "abc02c9c0c2da62003633749b496dd1794f2321c404f985b9579284cfda6a7e2"
     end
   end
 
@@ -34,7 +34,7 @@ class MoshRs < Formula
   end
 
   test do
-    assert_match "mosh-rs 0.1.5", shell_output("#{bin}/mosh --version")
-    assert_match "mosh-rs 0.1.5", shell_output("#{bin}/mosh-client --version")
+    assert_match "mosh-rs 0.1.6", shell_output("#{bin}/mosh --version")
+    assert_match "mosh-rs 0.1.6", shell_output("#{bin}/mosh-client --version")
   end
 end
